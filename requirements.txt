@@ -14,7 +14,7 @@ beautifulsoup4==4.12.3
 Brotli==1.1.0
 build==1.2.1
 cachetools==5.3.3
-certifi==2024.2.2
+certifi==2026.10.18
 cffi==1.16.0
 charset-normalizer==3.3.2
 chroma-hnswlib==0.7.3
