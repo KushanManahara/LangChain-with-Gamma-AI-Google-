@@ -144,7 +144,7 @@ ptyprocess==0.7.0
 pulsar-client==3.4.0
 pure-eval==0.2.2
 py==1.11.0
-pyarrow==15.0.2
+pyarrow==23.0.1
 pyasn1==0.6.0
 pyasn1_modules==0.4.0
 pycparser==2.22
