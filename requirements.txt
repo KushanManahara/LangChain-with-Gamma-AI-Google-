@@ -138,7 +138,7 @@ pluggy==1.4.0
 posthog==3.5.0
 prompt-toolkit==3.0.43
 proto-plus==1.23.0
-protobuf==4.25.3
+protobuf==5.29.6
 psutil==5.9.8
 ptyprocess==0.7.0
 pulsar-client==3.4.0
