@@ -197,7 +197,7 @@ torch==2.2.2
 tornado==6.4
 tqdm==4.66.2
 traitlets==5.14.2
-transformers==4.39.3
+transformers==5.25.0
 trio==0.25.0
 trio-websocket==0.11.1
 triton==2.2.0
