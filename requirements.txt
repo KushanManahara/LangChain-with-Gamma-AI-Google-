@@ -162,7 +162,7 @@ pyproject_hooks==1.0.0
 pyright==1.1.358
 pysbd==0.3.4
 PySocks==1.7.1
-pytest==8.1.1
+pytest==9.0.3
 python-dateutil==2.9.0.post0
 python-dotenv==1.0.0
 pytube==15.0.0
